@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ html,body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+ }
+ 
+ .section{
+    margin: 0;
+    padding: 0;
+    
+ }
+/* --- Global Styles & Variables --- */
+:root {
+    --bg-color-dark: #121212;
+    --text-color-light: #e0e0e0;
+    --accent-color: #ffd700; /* A gold color to match your portfolio's yellow */
+    --font-primary: 'Poppins', sans-serif;
+    --font-secondary: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color-dark);
+    color: var(--text-color-light);
+    font-family: var(--font-secondary);
+    line-height: 1.6;
+    
+    margin:0;
+}
+
+/* --- About Section Styling --- */
+#about {
+    padding: 100px 5%; /* Adds padding on all sides, with 5% horizontal padding for responsiveness */
+}
+
+.section-title {
+    font-family: var(--font-primary);
+    font-size: 3rem;
+    color: var(--text-color-light);
+    text-align: left;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: row; /* Arranges items in a row */
+    gap: 60px; /* Provides space between the text and image */
+    align-items: center; /* Vertically centers content */
+    flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+}
+
+.about-text {
+    flex: 2; /* Takes up more space than the image */
+    max-width: 600px; /* Prevents text from becoming too wide */
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; /* Makes the image circular */
+    border: 5px solid var(--accent-color); /* Adds a colored border */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5); /* A glowing effect */
+    transition: transform 0.3s ease-in-out;
+}
+
+.about-image img:hover {
+    transform: scale(1.05); /* Slightly enlarges the image on hover */
+}
+
+/* --- Responsive Design (for smaller screens) --- */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column-reverse; /* Stacks image on top of the text */
+        text-align: center;
+    }
+
+    .about-text {
+        max-width: 100%;
+    }
+}     
+
+#about {
+    padding: 80px 0;
+    background-color: black;
+}
+.container{
+    background-color:black;
+    
+}
+.section{
+    
+    width: 1300px;
+    height: 170px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.section-title{
+    color: white;
+}
+.about-text {
+    flex: 1;
+    color: rgba(255, 255, 255, 0.557);
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px; /* Adjust for desired shape */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+span{
+    color: rgb(220, 220, 98);
+}
+    </style>
+</head>
+<body>
+    
+
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I'm <span>[Shamique Zafar]</span>, a passionate and dedicated Frontend Developer with [number] years of experience. I thrive on creating beautiful, functional, and user-friendly web experiences.</p>
+                <p>My journey in web development began with a fascination for how design comes to life on the screen. I specialize in building responsive, accessible, and high-performance websites and applications. I am proficient in modern technologies and constantly learning new ones to stay at the cutting edge of web development.</p>
+                <a href="#contact" class="btn btn-primary">Let's Connect</a>
+            </div>
+            <div class="about-image">
+                <img src="image2.png" alt="A photo of [Your Name]">
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

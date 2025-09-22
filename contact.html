@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Contact Section */
+#contact {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f9f9f9, #f1f1f1);
+  text-align: center;
+  
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #f2bf31; /* yellow accent */
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.contact-text {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.contact-info {
+  margin-bottom: 50px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+.contact-info strong {
+  color: #000;
+}
+
+.contact-info a {
+  color: #007bff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact-info a:hover {
+  color: #0056b3;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 650px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px 18px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #f2bf31;
+  box-shadow: 0 0 8px rgba(242, 191, 49, 0.3);
+  outline: none;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+/* Button */
+.btn {
+  padding: 14px 30px;
+  font-size: 1rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: #f2bf31;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #e0ac13;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(242, 191, 49, 0.4);
+}
+
+    </style>
+</head>
+<body>
+    <section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-text">I'm currently open to new opportunities. Feel free to reach out to me for freelance projects, collaborations, or just to say hello!</p>
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:your.email@example.com">shamiquezafar37@gmail.com</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shamique-zafar-2619522ab/" target="_blank">https://www.linkedin.com/in/shamique-zafar-2619522ab/</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/shamique12" target="_blank">github.com/your-username</a></p>
+        </div>
+        
+        <form action="submit-form.php" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+</section>
+</body>
+</html>
